@@ -36,7 +36,7 @@ In the API's current state, this is just documentation and planning for future f
 - ~~`Player:playSound`~~
 - ~~`Player:stopSound`~~
 - ~~`Player:showTitle`~~
-- `#ff0000` ~~`Player:hideTitle`~~
+- ~~`Player:hideTitle`~~
 - `Player:setPlayerTime(time, relative)` → `nil`
 - `Player:getPlayerTime()` → `numer`
 - `Player:resetPlayerTime()` → `nil`
