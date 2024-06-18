@@ -76,3 +76,13 @@ More planned
 ### Game
 
 
+# Script Environment
+## (Constants) `_G.Time`
+| Key        | Value   |
+| :--------- | ------: |
+| `DAY`      |     `0` |
+| `NOON`     |  `6000` |
+| `SUNSET`   | `12000` |
+| `NIGHT`    | `13000` |
+| `MIDNIGHT` | `18000` |
+| `SUNRISE`  | `23000` |
