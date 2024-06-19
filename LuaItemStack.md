@@ -1,0 +1,1 @@
+`LuaItemStack.new()`
