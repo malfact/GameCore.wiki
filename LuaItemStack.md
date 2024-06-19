@@ -12,20 +12,9 @@
 | `LuaItemStack:setMaxDamage`   | `int` maxDamage        |  |
 | `LuaItemStack:setDamage`      | `int` damage           | |
 | `LuaItemStack:setUnbreakable` | `bool` unbreakable     | |
-| `LuaItemStack:setItemFlags`   | `str[]` flags          | *key* is an array of item flags.<br>See [Item Flags](https://github.com/malfact/GameCore/wiki/LuaItemStack#item-flags) |
+| `LuaItemStack:setItemFlags`   | `str[]` flags          | *key* is an array of item flags.<br>*from list:*`HIDE_ENCHANTS`, `HIDE_ATTRIBUTES`, `HIDE_UNBREAKABLE`, `HIDE_DESTROYS`, `HIDE_PLACED_ON`,`HIDE_ADDITIONAL_TOOLTIP`,`HIDE_DYE`,`HIDE_ARMOR_TRIM`,`HIDE_STORED_ENCHANTS` |
 | `LuaItemStack:addEnchantment` | `str` key,<br>`int` level | *key* is the namespaced key of the enchantment.<br> See [Minecraft Wiki](https://minecraft.wiki/w/Enchanting#Summary_of_enchantments). |
-| `LuaItemStack:addAttributeModifier` | `str` key,<br>`str` name,<br>`num` amount,<br>`str` operation,<br>[ `str` slot ] | *key* is the namespaced key of the attribute.<br> See [Minecraft Wiki](https://minecraft.wiki/w/Attribute)<br>*name* is a unique name for the modifier.<br>*operation* is the operation to use.<br> - `"add_value"`<br> - `"add_multiplied_base"`<br>- `"add_multiplied_total"`<br>*slot* is the equipment slot.<br>*from list:* `hand`,`off_hand`,`feet`,`legs`,`chest`|
-
-## Item Flags
-- HIDE_ENCHANTS
-- HIDE_ATTRIBUTES
-- HIDE_UNBREAKABLE
-- HIDE_DESTROYS
-- HIDE_PLACED_ON
-- HIDE_ADDITIONAL_TOOLTIP
-- HIDE_DYE
-- HIDE_ARMOR_TRIM
-- HIDE_STORED_ENCHANTS
+| `LuaItemStack:addAttributeModifier` | `str` key,<br>`str` name,<br>`num` amount,<br>`str` operation,<br>[ `str` slot ] | *key* is the namespaced key of the attribute.<br> See [Minecraft Wiki](https://minecraft.wiki/w/Attribute)<br>*name* is a unique name for the modifier.<br>*operation* is the operation to use.<br>*from list:* `add_value`, `add_multiplied_base`, `add_multiplied_total`<br>*slot* is the equipment slot.<br>*from list:* `hand`,`off_hand`,`feet`,`legs`,`chest`|
 
 # Java Methods
 - `LuaItemStack:getItemStack()` → `ItemStack`
