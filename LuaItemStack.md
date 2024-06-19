@@ -10,7 +10,8 @@
 - `LuaItemStack:setMaxDamage(int)`
 - `LuaItemStack:setDamage(int)`
 - `LuaItemStack:setUnbreakable(bool)`
-- `LuaItemStack:setItemFlags(String[])`
+- `LuaItemStack:setItemFlags(str[])`
+- `LuaItemStack:addEnchantment(str,int)`
 
 # Java Methods
 - `LuaItemStack:getItemStack()` → `ItemStack`
