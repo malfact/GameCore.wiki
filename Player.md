@@ -1,4 +1,8 @@
 # Events
+Use the link the the the javadocs for information on what methods each event has.
+
+Each will include the methods of itself and its parents <br>
+(excluding: `getHandlers`, `callEvent`, `toString`, `hashCode`, `equals`, `clone`, `notify`, `notifyAll`, `wait` and `finalize`)
 ### bukkit.event.player
 | Lua Event | Bukkit Event | Notes|
 | --------------------- | ---- | --- |
