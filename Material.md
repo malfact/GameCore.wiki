@@ -1,5 +1,17 @@
 `_G.Material.<NAME>`
 
+> [!NOTE]
+> `print(Material.<NAME>)` will print the minimal NamespacedKey of the Material. <br>
+> *(i.e. `print(Material.stone)` would print `stone`)*
+
+> [!TIP]
+> Materials support the equals operation with other materials, as well as string. <br>
+> - `Material.cobblestone` == `Material.cobblestone` → `true`
+> - `Material.iron_sword` == `Material.air` → `false`
+> - `Material.iron_helmet` == `nil` → `false`
+> - `Material.stick` == `"stick"` → `true`
+> - `Material.stick` == `"minecraft:stick"` → `true`
+
 ## Fields
 ### `Material`.maxStackSize → `int`
 ### `Material`.maxDurability → `int`
