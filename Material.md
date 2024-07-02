@@ -1,5 +1,3 @@
-`_G.Material.<NAME>`
-
 > [!NOTE]
 > `print(Material.<NAME>)` will print the minimal NamespacedKey of the Material. <br>
 > *(i.e. `print(Material.stone)` would print `stone`)*
@@ -11,6 +9,15 @@
 > - `Material.iron_helmet` == `nil` → `false`
 > - `Material.stick` == `"stick"` → `true`
 > - `Material.stick` == `"minecraft:stick"` → `true`
+
+## Constructor
+You cannot directly create a new Material, but you can reference it in two ways:
+- Material.\<NAME\>
+or
+- "\<NAME\>"
+
+Using `Material.<NAME>`, you can access the fields of the material. <br>
+Using `"<NAME>"` is a viable option to pass into functions that require a material.
 
 ## Fields
 ### `Material`.maxStackSize → `int`
