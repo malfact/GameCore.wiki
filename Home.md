@@ -11,6 +11,7 @@ There exists global libraries for accessing parts of the Bukkit API in Lua.
 - ~~AttributeLib~~ *(NYI)*
 
 There are also libraries available sandboxed to each script environment.
+- [GameLib](../Game)
 - [WorldLib](../World)
 - ~~EntityLib~~ *(Wiki WIP)*
 - [PlayerLib](../Player)
