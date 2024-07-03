@@ -1,0 +1,37 @@
+# Display
+## Fields
+| Name | Type | *Notes* |
+| ---- | ---- | ---- |
+| interpolationDuration | `int`      | |
+| teleportDuration      | `int`      | |
+| viewRange             | `float`    | |
+| shadowRadius          | `float`    | |
+| displayWidth          | `float`    | |
+| displayHeight         | `float`    | |
+| interpolationDelay    | `int`      | |
+| billboard             | `string`   | |
+| glowColorOverride     | `string`   | |
+| location              | `Location` | |
+## Functions
+| Name | Returns | Parameters | *Notes* |
+| ---- | ---- | ---- | ---- |
+| getTransformation | `Vector3`, `float`, `Vector3`, `Float` | | |
+| setTransformation | `nil`                                  | `Vector3`, `float`, `Vector3`, `Float` | |
+| getBrightness     | `int`, `int`                           | | |
+| setBrightness     | `nil`                                  | `int`, `int` |
+| remove            | `nil`                                  | | |
+| spawn             | `nil`                                  | | |
+
+# TextDisplay
+## Fields
+| Name | Type | *Notes* |
+| ---- | ---- | ---- |
+# BlockDisplay `NYI`
+`NYI`
+## Fields
+| Name | Type | *Notes* |
+| ---- | ---- | ---- |
+# ItemDisplay `NYI`
+## Fields
+| Name | Type | *Notes* |
+| ---- | ---- | ---- |
