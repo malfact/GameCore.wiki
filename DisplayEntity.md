@@ -20,7 +20,7 @@
 | getBrightness     | `int`, `int`                           | | |
 | setBrightness     | `nil`                                  | `int`, `int` |
 | remove            | `nil`                                  | | |
-| spawn             | `nil`                                  | | |
+| spawn             | `nil`                                  | [`Location`] | |
 
 # TextDisplay
 ## Fields
