@@ -26,6 +26,15 @@
 ## Fields
 | Name | Type | *Notes* |
 | ---- | ---- | ---- |
+| text              | `string` | |
+| lineWidth         | `int`    | |
+| backgroundColor   | `string` | *Only allows for `DyeColor` currently* |
+| textOpacity       | `byte`   | |
+| shadowed          | `bool`   | |
+| seeThrough        | `bool`   | |
+| defaultBackground | `bool`   | |
+| alignment         | `bool`   | |
+
 # BlockDisplay `NYI`
 `NYI`
 ## Fields
