@@ -42,6 +42,6 @@
 | sub | `Vector3` | `Vector3` | |
 | max | `Vector3` | `Vector3` | *Max of each: `x`, `y`, `z`* |
 | min | `Vector3` | `Vector3` | *Min of each: `x`, `y`, `z`* |
-| multiply | `Vector3` | `Vector3` | *Not Matrix Multiplication*<br>*Element-wise multiplication <`x1*x2`,`y1*y2`,`z1*z2`>*|
-| divide | `Vector3` | `Vector3` | *Element-wise division<`x1/x2`,`y1/y2`,`z1/z2`>*
+| multiply | `Vector3` | `Vector3` \| `double` | *Not Matrix Multiplication*<br>*Element-wise multiplication <`x1*x2`,`y1*y2`,`z1*z2`>*|
+| divide | `Vector3` | `Vector3` \| `double` | *Element-wise division<`x1/x2`,`y1/y2`,`z1/z2`>*
 | equals | `boolean` | `Vector3` \| `Location` | |
